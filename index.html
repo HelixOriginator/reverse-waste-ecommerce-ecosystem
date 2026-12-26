@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Policy and grant concept proposal: Integrated Reverse Waste Management and Reverse E-Commerce Ecosystem, Lucknow pilot.">
+<meta name="author" content="Kallol Chakrabarti">
+<meta name="theme-color" content="#0b0f17">
+<title>Integrated Reverse Waste Management & Reverse E-Commerce Ecosystem | Lucknow Pilot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0f17;--bg2:#111827;--card:#161f2e;--line:rgba(148,163,184,.16);--tx:#f3f4f6;--mut:#9ca3af;--gold:#eab308;--amb:#f59e0b;--blue:#38bdf8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--tx);line-height:1.65;overflow-x:hidden;
+background-image:radial-gradient(900px 500px at 85% -5%,rgba(56,189,248,.13),transparent 60%),radial-gradient(700px 500px at -5% 20%,rgba(234,179,8,.10),transparent 60%)}
+a{color:var(--blue)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:20;background:rgba(11,15,23,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px}
+.brand{font-weight:800;white-space:nowrap;color:var(--tx);text-decoration:none}.brand b{color:var(--gold)}
+nav ul{display:flex;gap:2px;list-style:none;margin-left:auto;overflow-x:auto;scrollbar-width:thin}
+nav ul a{display:block;padding:8px 7px;color:var(--mut);text-decoration:none;font-size:.8rem;font-weight:500;white-space:nowrap;border-radius:8px;transition:.2s}
+nav ul a:hover,nav ul a.on{color:var(--tx);background:rgba(56,189,248,.12)}
+section{padding:80px 0;border-bottom:1px solid var(--line)}
+section:nth-of-type(even){background:rgba(17,24,39,.6)}
+.eyebrow{color:var(--gold);font-weight:700;font-size:.85rem;margin-bottom:8px}
+h1{font-size:clamp(2.1rem,5.6vw,3.9rem);line-height:1.1;letter-spacing:-.03em;font-weight:800;max-width:19ch}
+h2{font-size:clamp(1.55rem,3.4vw,2.3rem);line-height:1.2;letter-spacing:-.02em;margin-bottom:14px}
+h3{font-size:1.08rem;margin-bottom:8px;line-height:1.35}
+.lead{color:var(--mut);font-size:1.07rem;max-width:72ch}
+.hero{padding:100px 0 80px}
+.badge{display:inline-block;border:1px solid rgba(234,179,8,.5);color:var(--gold);background:rgba(234,179,8,.08);padding:6px 14px;border-radius:99px;font-size:.82rem;font-weight:600;margin-bottom:22px}
+.hero .lead{margin:22px 0 30px}
+.btn{display:inline-block;padding:13px 22px;border-radius:10px;font:600 .95rem Inter,system-ui,sans-serif;text-decoration:none;margin:0 10px 10px 0;transition:.2s;border:1px solid var(--line);color:var(--tx);background:var(--card);cursor:pointer}
+.btn.primary{background:linear-gradient(135deg,var(--gold),var(--amb));color:#111;border:0}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.4)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.grid{display:grid;gap:16px;margin-top:30px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.card{background:linear-gradient(160deg,rgba(22,31,46,.95),rgba(22,31,46,.65));border:1px solid var(--line);border-radius:16px;padding:24px;transition:border-color .25s,transform .25s}
+.card:hover{border-color:rgba(56,189,248,.45);transform:translateY(-3px)}
+.card p,.card li{color:var(--mut);font-size:.95rem}
+.card ul{padding-left:18px}.card li{margin-bottom:6px}
+.stat b{display:block;font-size:1.9rem;color:var(--blue);letter-spacing:-.02em}
+.note{margin-top:24px;border-left:3px solid var(--gold);background:rgba(234,179,8,.07);padding:16px 20px;border-radius:0 12px 12px 0;max-width:90ch}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tab{background:var(--card);border:1px solid var(--line);color:var(--mut);padding:11px 18px;border-radius:99px;font:600 .9rem Inter,system-ui,sans-serif;cursor:pointer;transition:.2s}
+.tab[aria-selected="true"],.tab[aria-pressed="true"]{background:var(--blue);color:#06121c;border-color:var(--blue)}
+.panel{margin-top:18px}.panel[hidden]{display:none}
+.tbl{overflow-x:auto;margin-top:28px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.92rem}
+th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--gold);font-size:.85rem}td{color:var(--mut)}td:first-child{color:var(--tx);font-weight:600}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:18px}
+.step{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:12px;padding:16px;font-size:.9rem;color:var(--mut)}
+.step b{display:block;color:var(--tx);margin-bottom:4px}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin-top:20px}
+.calc label{display:block;font-size:.88rem;color:var(--mut);margin-bottom:14px}
+.calc label output{float:right;color:var(--tx);font-weight:700}
+.calc input[type=range]{width:100%;accent-color:var(--gold)}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+.kpis div{border:1px solid var(--line);border-radius:12px;padding:12px;font-size:.82rem;color:var(--mut)}
+.kpis b{display:block;font-size:1.3rem;color:var(--tx)}
+.bar{display:grid;grid-template-columns:120px 1fr 90px;gap:10px;align-items:center;font-size:.82rem;color:var(--mut);margin-bottom:8px}
+.bar i{display:block;height:8px;border-radius:9px;background:linear-gradient(90deg,var(--blue),var(--gold));transition:width .35s}
+.bar span:last-child{text-align:right;color:var(--tx)}
+.time{margin-top:30px;border-left:2px solid var(--line);padding-left:24px}
+.phase{position:relative;margin-bottom:18px}
+.phase:before{content:"";position:absolute;left:-32px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(234,179,8,.18)}
+.tag{display:inline-block;font-size:.8rem;color:var(--blue);font-weight:700;margin-bottom:4px}
+details{margin-top:28px;color:var(--mut);font-size:.9rem}summary{cursor:pointer;color:var(--tx);font-weight:600}details li{margin:6px 0 0 18px}
+footer{padding:50px 0 90px;text-align:center;color:var(--mut)}
+footer .by{color:var(--tx);font-weight:600}
+footer .hl{display:inline-block;margin:14px 0;padding:8px 16px;border-radius:10px;border:1px solid rgba(234,179,8,.5);background:rgba(234,179,8,.1);color:var(--gold);font-weight:700}
+#top{position:fixed;right:18px;bottom:18px;z-index:30;width:46px;height:46px;border-radius:50%;border:0;background:var(--gold);color:#111;font-size:1.3rem;cursor:pointer;opacity:0;visibility:hidden;transition:.3s}
+#top.show{opacity:1;visibility:visible}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.js .rv.in{opacity:1;transform:none}
+@media(max-width:640px){section{padding:56px 0}.brand span{display:none}.bar{grid-template-columns:96px 1fr 78px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}}
+@media print{.js .rv{opacity:1;transform:none}nav,#top{display:none}.panel[hidden]{display:block}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap">
+<a class="brand" href="#home"><b>&#8635;</b> <span>ReverseLoop Lucknow</span></a>
+<ul>
+<li><a href="#summary">Problem</a></li><li><a href="#model">3 Categories</a></li><li><a href="#novelty">Why Novel</a></li><li><a href="#impact">Calculator</a></li><li><a href="#revenue">Revenue & Jobs</a></li><li><a href="#economy">National Impact</a></li><li><a href="#challenges">Challenges</a></li><li><a href="#grant">Grant Scope</a></li><li><a href="#roadmap">Roadmap</a></li><li><a href="#contact">Contact</a></li>
+</ul>
+</div></nav>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="badge">Policy & Grant Concept Proposal | Lucknow Pilot</div>
+<h1>Integrated Reverse Waste Management & Reverse <span style="white-space:nowrap">E-Commerce</span> Ecosystem</h1>
+<p class="lead">Urban India has mastered forward quick-commerce, where goods arrive at the door within minutes. It now needs a structured, on-demand reverse logistics infrastructure that turns daily waste into traceable revenue, circular-economy compliance and local employment.</p>
+<a class="btn primary" href="#model">Explore 3-Category Model</a>
+<a class="btn" href="#roadmap">View Grant & Pilot Roadmap</a>
+</div></section>
+
+<section id="summary"><div class="wrap">
+<div class="eyebrow">Executive summary and core problem</div>
+<h2>Delivery is instant. The return journey is mostly unorganised.</h2>
+<p class="lead">Lucknow has made real progress in municipal waste: door-to-door collection and processing capacity are strong. This proposal does not replace that system. It adds an on-demand, traceable layer for the items and moments that a fixed daily round does not serve well.</p>
+<div class="grid g3">
+<div class="card stat rv"><b>~2,000 TPD</b><p>Municipal solid waste generated daily in Lucknow, against about 2,100 TPD of processing capacity.<sup><a href="#refs">1</a></sup></p></div>
+<div class="card stat rv"><b>96.53%</b><p>Reported door-to-door collection efficiency, with source segregation above 70%.<sup><a href="#refs">1</a></sup></p></div>
+<div class="card stat rv"><b>1 April 2026</b><p>Solid Waste Management Rules, 2026 took effect: four-stream segregation, bulk generator duties and online tracking.<sup><a href="#refs">2</a></sup></p></div>
+</div>
+<div class="grid g2">
+<div class="card rv"><h3>Forward quick-commerce</h3><ul><li>Order placed in one tap</li><li>Rider tracked live</li><li>Every item scanned and accounted for</li><li>Clear price and service promise</li></ul></div>
+<div class="card rv"><h3>Reverse waste logistics today</h3><ul><li>Missed collection windows leave urgent items at home</li><li>E-commerce cartons and packaging pile up</li><li>Household and small-business waste gets mixed, losing value</li><li>Informal collectors do vital work with little data, safety cover or formal credit</li></ul></div>
+</div>
+<p class="note rv"><strong>What public funding should buy:</strong> not waste hauling, but verified data, traceability, revenue generation and dignified employment. Every kilogram should have a recorded source, handler, weight and destination.</p>
+</div></section>
+
+<section id="model"><div class="wrap">
+<div class="eyebrow">Integrated architecture</div>
+<h2>Three categories, one shared rider fleet, hub and data spine</h2>
+<div class="tabs" role="tablist" aria-label="Categories">
+<button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="true">Category 1: Micro-Waste Pickup</button>
+<button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Category 2: Return Layer</button>
+<button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Category 3: B2B & RWA</button>
+</div>
+<div class="panel card" role="tabpanel" id="p1" aria-labelledby="t1">
+<h3>On-Demand Micro-Waste Pickup (Reverse Quick-Commerce)</h3>
+<p>Rapid 15 to 30 minute dispatch by electric two-wheelers and e-rickshaws for urgent household waste: broken glass, small e-waste (chargers, batteries, routers), expired packaging and cardboard cartons.</p>
+<div class="grid g3">
+<div><h3>How it runs</h3><p>Urgent hazards get rapid dispatch. Non-urgent items are batched into time slots to cut cost, kilometres and rider pressure.</p></div>
+<div><h3>Safety rules</h3><p>Puncture-proof glass sleeves, fire-safe battery boxes, and handover of e-waste and batteries only to registered recyclers. No delivery-time penalties for riders.</p></div>
+<div><h3>Revenue and livelihoods</h3><p>Convenience fees, household subscriptions and earnings for gig riders, with priority onboarding of existing kabadiwalas and waste pickers.</p></div>
+</div></div>
+<div class="panel card" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+<h3>Reverse E-Commerce & Packaging Return Layer</h3>
+<p>Structured take-back that lets dark stores, e-commerce partners and local retailers return empty cardboard boxes, bubble wrap, plastics and containers to decentralised micro-sorting hubs.</p>
+<div class="grid g3">
+<div><h3>Backhaul first</h3><p>Where partners agree, riders collect packaging on the return leg of a delivery, using trips that already happen.</p></div>
+<div><h3>EPR support</h3><p>Weight and chain-of-custody records help producers, brand owners and registered recyclers substantiate Extended Producer Responsibility (EPR) claims. Certificates remain with the authorised CPCB system.</p></div>
+<div><h3>Revenue</h3><p>Segregated material resale, partner service fees and compliance data services.</p></div>
+</div></div>
+<div class="panel card" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+<h3>Hyperlocal B2B & RWA Bulk Cleanup</h3>
+<p>Scheduled and event-based clearance for local clinics, optical and retail outlets, marriage halls, banquet venues and Residential Welfare Associations (RWAs).</p>
+<div class="grid g3">
+<div><h3>Digital green credits</h3><p>Dry recyclables become verified digital green credits: internal pilot points backed by weighed, destination-confirmed records. They are not statutory Green Credits or carbon credits unless later recognised.</p></div>
+<div><h3>Bulk generators</h3><p>Helps qualifying venues document their duties under the SWM Rules, 2026, and supports corporate CSR partnerships.</p></div>
+<div><h3>Clear exclusion</h3><p>Biomedical waste from clinics is never collected. It stays with authorised biomedical waste operators. Only non-contaminated dry recyclables are accepted.</p></div>
+</div></div>
+</div></section>
+
+<section id="novelty"><div class="wrap">
+<div class="eyebrow">Why it is novel</div>
+<h2>The parts exist. The accountable, open, ward-level system joining them is the innovation.</h2>
+<p class="lead">On-demand pickup, scrap apps, delivery-rider take-back and deposit-refund technology are already in the market. We do not claim to be first at any of them. Our proposition is to combine them into one neutral layer a city can audit. We have not found this combination in our desk research; a formal prior-art review is part of Phase 1.</p>
+<div class="tbl rv"><table>
+<tr><th>Existing approach</th><th>What it does</th><th>What this framework adds</th></tr>
+<tr><td>30-minute garbage pickup apps (for example Garbasy, Bengaluru)<sup><a href="#refs">3</a></sup></td><td>Convenience collection for households</td><td>Material-wise sorting and proof of where each load ends up</td></tr>
+<tr><td>Scrap pickup platforms</td><td>Buy saleable scrap on request</td><td>Also handles low-value and hazardous items, routed to authorised channels</td></tr>
+<tr><td>Brand take-back through quick-commerce (Zepto and Eveready batteries)<sup><a href="#refs">4</a></sup></td><td>One brand, one item stream</td><td>Platform-neutral hubs open to many brands and materials</td></tr>
+<tr><td>Recycling marketplaces and deposit-refund systems<sup><a href="#refs">5</a></sup></td><td>Trade and traceability for specific material flows</td><td>Links household, retail and RWA sources to ward-level public reporting</td></tr>
+<tr><td>Municipal door-to-door collection</td><td>Scheduled citywide service</td><td>A complementary on-demand layer that reports back to the city</td></tr>
+</table></div>
+<div class="grid g4">
+<div class="card rv"><h3>Waste Passport</h3><p>A QR tag per bag records source type, material, weight at pickup and hub, and final recycler. Weight mismatches are flagged for audit.</p></div>
+<div class="card rv"><h3>Zero-Extra-Kilometre Backhaul</h3><p>Packaging rides back on existing delivery routes where partners participate, and the saving is measured rather than assumed.</p></div>
+<div class="card rv"><h3>Kabadiwala-First Formalisation</h3><p>Informal collectors become trained, identified, digitally paid partners with safety gear, not displaced competitors.</p></div>
+<div class="card rv"><h3>Open Ward Circularity Score</h3><p>A public dashboard of kilograms recovered, rejection rate and jobs, with open data formats other cities can reuse.</p></div>
+</div>
+</div></section>
+
+<section id="impact"><div class="wrap">
+<div class="eyebrow">Interactive view</div>
+<h2>From waste to revenue, employment and digital green credits</h2>
+<div class="tabs"><button class="tab view" data-v="flow" aria-pressed="true">Visual flow</button><button class="tab view" data-v="calc" aria-pressed="false">Pilot impact calculator</button></div>
+<div id="v-flow" class="panel">
+<div class="tabs"><button class="tab src" data-s="home" aria-pressed="true">Household waste</button><button class="tab src" data-s="biz" aria-pressed="false">B2B and RWA waste</button></div>
+<div class="flow" id="flow" aria-live="polite"></div>
+</div>
+<div id="v-calc" class="panel" hidden>
+<p class="lead">A planning model for one pilot cluster. All figures are assumptions to be tested in the pilot, not results.</p>
+<div class="calc">
+<div class="card" id="inputs"></div>
+<div class="card" aria-live="polite"><div class="kpis" id="kpis"></div><div id="bars"></div><p id="verdict" class="note"></p></div>
+</div>
+<details><summary>Fixed assumptions used</summary><ul>
+<li>4 kg per household pickup, 2 pickups a month per active home, 150 kg per B2B or RWA client a month with 4 visits</li>
+<li>65% of collected weight is saleable; generators are paid Rs 4 per saleable kg</li>
+<li>EPR data service at Rs 1,500 per saleable tonne</li>
+<li>14 trips per rider per day, 26 days; Rs 23,000 per rider per month including e-vehicle lease and charging</li>
+<li>6 hub workers at Rs 15,000, 4 technicians and coordinators at Rs 20,000, Rs 70,000 hub and software overheads a month</li>
+</ul></details>
+</div>
+</div></section>
+
+<section id="revenue"><div class="wrap">
+<div class="eyebrow">Revenue generation and employment impact</div>
+<h2>Several income streams, four job families</h2>
+<div class="tbl rv"><table>
+<tr><th>Revenue stream</th><th>Who pays</th><th>Category</th><th>Employment supported</th></tr>
+<tr><td>Micro-convenience fees and subscriptions</td><td>Households</td><td>1</td><td>Gig-based reverse-logistics riders</td></tr>
+<tr><td>B2B monthly retainers and event clearance</td><td>Venues, shops, RWAs</td><td>3</td><td>Riders, e-rickshaw crews, coordinators</td></tr>
+<tr><td>Segregated recyclable resale</td><td>Registered recyclers and aggregators</td><td>1, 2, 3</td><td>Micro-sorting hub operators, waste-category technicians</td></tr>
+<tr><td>EPR data compliance services</td><td>Producers, brand owners, recyclers</td><td>2</td><td>Digital dashboard coordinators</td></tr>
+<tr><td>CSR partnerships</td><td>Companies</td><td>3 and training</td><td>Skilling and safety trainers</td></tr>
+</table></div>
+</div></section>
+
+<section id="economy"><div class="wrap">
+<div class="eyebrow">National economy</div>
+<h2>How a proven ward model could matter nationally</h2>
+<p class="lead">Government estimates put India's circular economy at about US$2 trillion in market value with close to 10 million jobs by 2050.<sup><a href="#refs">6</a></sup> That is the whole economy-wide opportunity, not this project's forecast. This pilot tests one missing link: getting clean, traceable material from doorsteps to recyclers.</p>
+<div class="grid g3">
+<div class="card rv"><h3>Import and resource security</h3><p>Better recovery of e-waste, batteries, paper and metals feeds domestic manufacturing and can reduce dependence on imported raw material.</p></div>
+<div class="card rv"><h3>Formal jobs and MSMEs</h3><p>Ward hubs can be run as micro-enterprises by self-help groups, youth and existing collectors, creating local income and tax-visible transactions.</p></div>
+<div class="card rv"><h3>Lower municipal cost</h3><p>Material recovered early need not be hauled mixed to large plants or dumpsites. The pilot will measure the actual saving per tonne.</p></div>
+<div class="card rv"><h3>Trustworthy compliance</h3><p>Verified weights make EPR reporting harder to fake and easier to audit.</p></div>
+<div class="card rv"><h3>Climate and public health</h3><p>Less open burning, fewer sharp-object injuries and safer battery handling.</p></div>
+<div class="card rv"><h3>Replicable public infrastructure</h3><p>Open standards allow other cities to adopt the system without being locked to one vendor, supporting Mission LiFE and Viksit Bharat 2047 goals.</p></div>
+</div>
+</div></section>
+
+<section id="challenges"><div class="wrap">
+<div class="eyebrow">National challenges and risks</div>
+<h2>What can go wrong, and how we plan for it</h2>
+<div class="tbl rv"><table>
+<tr><th>Challenge</th><th>Response built into the pilot</th><th>Success test</th></tr>
+<tr><td>Low segregation at source</td><td>Item-wise app prompts, RWA champions, rewards only for clean material</td><td>Rejection rate at hub below 10%</td></tr>
+<tr><td>Small pickups cost more than they earn</td><td>Batching, backhaul, minimum fee, B2B anchor clients</td><td>Contribution-positive cluster by month 12</td></tr>
+<tr><td>Informal sector exclusion</td><td>Enrolment, training, digital payment, protective gear, insurance support</td><td>At least 50% of field workers from the informal sector</td></tr>
+<tr><td>Fraud in weights and credits</td><td>Two-point weighing, recycler acknowledgement, random audits</td><td>Over 95% of loads reconciled</td></tr>
+<tr><td>Rider and worker safety</td><td>No speed penalties, sealed containers, incident log</td><td>Zero serious injuries</td></tr>
+<tr><td>Privacy of household data</td><td>Minimum data, consent, ward-level public figures only</td><td>Compliance with India's data protection law</td></tr>
+<tr><td>Duplication of municipal services</td><td>Written coordination protocol with Lucknow Nagar Nigam</td><td>Signed agreement before launch</td></tr>
+</table></div>
+</div></section>
+
+<section id="grant"><div class="wrap">
+<div class="eyebrow">Infrastructure and government support requested</div>
+<h2>Grant scope and target alignment</h2>
+<div class="tbl rv"><table>
+<tr><th>Programme or body</th><th>Alignment</th><th>Note as of December 2026</th></tr>
+<tr><td>Swachh Bharat Mission (Urban) 2.0</td><td>Garbage-free cities, segregation, processing</td><td>Original term ran to October 2026; continuation terms to be confirmed with MoHUA and the State Mission</td></tr>
+<tr><td>StartinUP (Uttar Pradesh)</td><td>State startup recognition, incubation and incentives</td><td>Apply through the state portal or a recognised incubator</td></tr>
+<tr><td>Lucknow Municipal Corporation / Lucknow Smart City</td><td>Ward permissions, hub space, data coordination</td><td>Primary pilot partner sought</td></tr>
+<tr><td>Startup India Seed Fund Scheme (DPIIT)</td><td>Early-stage startup support</td><td>Closed to new applications on 31 May 2026; to be pursued only if reopened<sup><a href="#refs">7</a></sup></td></tr>
+<tr><td>DST NIDHI-PRAYAS 2.0</td><td>Prototype grant for a physical product, such as a smart weighing and QR hub kit</td><td>Applied through PRAYAS Centres<sup><a href="#refs">8</a></sup></td></tr>
+<tr><td>DST Waste Management Technologies Programme</td><td>Technology development and demonstration</td><td>Subject to an open call for proposals</td></tr>
+<tr><td>CPCB / UPPCB (EPR framework)</td><td>Traceability and authorised channels</td><td>Regulatory guidance, not a grant source</td></tr>
+</table></div>
+<div class="grid g3">
+<div class="card rv"><span class="tag">Ask 1</span><h3>Seed / innovation grant</h3><p>Lightweight tracking dashboard, green credit ledger, QR and weighing kit. Indicative pilot requirement: Rs 43 lakh over 12 months.</p></div>
+<div class="card rv"><span class="tag">Ask 2</span><h3>Pilot municipal space</h3><p>Space for decentralised Micro-Sorting and Material Recovery Stations in the pilot wards.</p></div>
+<div class="card rv"><span class="tag">Ask 3</span><h3>Ward-level coordination</h3><p>A nodal officer, RWA and safai mitra engagement, and access to relevant ward data.</p></div>
+</div>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+<div class="eyebrow">Pilot rollout roadmap, Lucknow, Uttar Pradesh</div>
+<h2>Three phases, each with a gate before more money is spent</h2>
+<div class="time">
+<div class="phase card rv"><span class="tag">Phase 1 | Months 1 to 4 | Indicative Rs 8 lakh</span><h3>Framework & Digital Prototype</h3><p>Baseline waste survey, prior-art and legal review, partner letters, dashboard and ledger prototype.<br><strong>Gate:</strong> working prototype, ward partner and at least one registered recycler signed.</p></div>
+<div class="phase card rv"><span class="tag">Phase 2 | Months 5 to 12 | Indicative Rs 35 lakh</span><h3>Ward-Level Pilot & Micro-Sorting Hub</h3><p>Two contrasting wards, one hub, all three categories, monthly public scorecard.<br><strong>Gate:</strong> targets on rejection rate, reconciliation, safety and unit economics met.</p></div>
+<div class="phase card rv"><span class="tag">Phase 3 | Months 13 to 30 | Sized from pilot data</span><h3>EPR Scaling & City-Wide Expansion</h3><p>Brand and recycler integrations, more hubs, open data standard, replication kit for other cities.<br><strong>Gate:</strong> independent evaluation and a financing plan that relies less on grants.</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="eyebrow">Contact and collaboration</div>
+<h2>Partner with the Lucknow pilot</h2>
+<p class="lead">We invite government departments, municipal bodies, recyclers, commerce platforms, RWAs and CSR teams.</p>
+<div class="grid g3">
+<div class="card"><h3>Email</h3><p><a href="mailto:kallolchitralimagicpen@gmail.com" style="overflow-wrap:anywhere">kallolchitralimagicpen@gmail.com</a></p></div>
+<div class="card"><h3>Phone</h3><p><a href="tel:+918881555255">8881555255</a></p></div>
+<div class="card"><h3>Location</h3><p>Lucknow, Uttar Pradesh, India</p></div>
+</div>
+<details id="refs"><summary>References (checked December 2026)</summary><ol>
+<li><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2216806&reg=3&lang=1">PIB: Lucknow zero fresh waste dump city</a></li>
+<li><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246814&reg=3&lang=2">PIB: Solid Waste Management Rules, 2026</a></li>
+<li><a href="https://newsable.asianetnews.com/karnataka-news/kachra-as-a-service-bengaluru-startup-launches-garbage-pickup-app-internet-asks-why-articleshow-hzn46ca">Asianet Newsable: Garbasy on-demand pickup</a></li>
+<li><a href="https://openthemagazine.com/business/zepto-and-eveready-launch-doorstep-battery-recycling-can-quick-commerce-turn-dead-batteries-into-a-green-ipo-story">Open: Zepto and Eveready battery take-back</a></li>
+<li><a href="https://www.printweek.in/features/recykals-platform-manages-the-complete-lifecycle-of-a-drs-product-61923">PrintWeek: Recykal and the Goa deposit refund system</a></li>
+<li><a href="https://www.newsonair.gov.in/indias-circular-economy-to-reach-2-trillion-by-2050-creating-10-million-jobs-minister-bhupender-yadav">News On AIR: circular economy estimate</a></li>
+<li><a href="https://srfcapital.studio/resources/articles/startup-india-seed-fund-what-happened">SRF Capital: Startup India Seed Fund status</a></li>
+<li><a href="https://nidhi-prayas.org/documents/dst-nidhi-prayas-2.0-program-guidelines-2026.pdf">DST NIDHI-PRAYAS 2.0 guidelines</a></li>
+</ol></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p class="by">Created by Kallol Chakrabarti, Asia Book Of Records Holder, Global Peer Reviewer, India Book of Records Holder.</p>
+<p class="hl">Featured interview aired on national channel India News.</p>
+<p>&copy; 2026 Kallol Chakrabarti. Integrated Reverse Waste Management & Reverse E-Commerce Ecosystem concept framework, December 2026. All rights reserved.</p>
+</div></footer>
+<button id="top" aria-label="Back to Top" title="Back to Top">&uarr;</button>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+
+var tabs=$$('[role="tab"]');
+function pick(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}
+tabs.forEach(function(t,i){t.onclick=function(){pick(t)};t.onkeydown=function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){var n=tabs[(i+d+tabs.length)%tabs.length];pick(n);n.focus()}}});
+
+function toggle(sel,btn){$$(sel).forEach(function(x){x.setAttribute('aria-pressed',x===btn)})}
+$$('.view').forEach(function(b){b.onclick=function(){toggle('.view',b);$('#v-flow').hidden=b.dataset.v!=='flow';$('#v-calc').hidden=b.dataset.v!=='calc'}});
+var flows={
+home:[['1. Request','Household books a pickup for glass, cartons or small e-waste'],['2. Collect','Trained rider arrives by e-vehicle and tags the bag'],['3. Sort','Hub weighs, sorts and rejects unsafe mixing'],['4. Recover','Material goes to registered recyclers'],['5. Revenue','Fee plus material sale'],['6. Employment','Rider and hub worker earnings'],['7. Green credits','Points issued after the recycler confirms receipt']],
+biz:[['1. Schedule','Venue, shop, clinic or RWA books a retainer or event slot'],['2. Collect','E-rickshaw crew lifts dry, non-hazardous recyclables'],['3. Verify','Two-point weighing and Waste Passport record'],['4. Recover','Bales go to recyclers; EPR-relevant data is logged'],['5. Revenue','Retainer, resale and compliance data services'],['6. Employment','Crew, technician and coordinator jobs'],['7. Green credits','Verified credits and a CSR-ready impact report']]};
+function draw(k){$('#flow').innerHTML=flows[k].map(function(s){return '<div class="step"><b>'+s[0]+'</b>'+s[1]+'</div>'}).join('')}
+$$('.src').forEach(function(b){b.onclick=function(){toggle('.src',b);draw(b.dataset.s)}});draw('home');
+
+var fields=[['hh','Households in pilot area',2000,50000,1000,10000,''],['ad','Households actively using (%)',2,40,1,12,'%'],['fee','Fee per household pickup (Rs)',10,100,1,39,''],['b2b','B2B and RWA clients',0,300,5,60,''],['ret','Monthly retainer per client (Rs)',300,6000,100,1500,''],['price','Average resale price (Rs per kg)',4,30,1,12,'']];
+$('#inputs').innerHTML=fields.map(function(f){return '<label for="'+f[0]+'">'+f[1]+'<output id="o-'+f[0]+'"></output><input type="range" id="'+f[0]+'" min="'+f[2]+'" max="'+f[3]+'" step="'+f[4]+'" value="'+f[5]+'"></label>'}).join('');
+var nf=new Intl.NumberFormat('en-IN',{maximumFractionDigits:0}),rs=function(n){return 'Rs '+nf.format(Math.round(n))};
+function calc(){
+var v={};fields.forEach(function(f){v[f[0]]=+document.getElementById(f[0]).value;document.getElementById('o-'+f[0]).textContent=nf.format(v[f[0]])+f[6]});
+var pickups=v.hh*v.ad/100*2,kg=pickups*4+v.b2b*150,sale=kg*0.65,riders=Math.ceil((pickups+v.b2b*4)/(14*26));
+var rev=[['Fees',pickups*v.fee],['Retainers',v.b2b*v.ret],['Material resale',sale*v.price],['EPR data',sale/1000*1500]];
+var total=rev.reduce(function(a,r){return a+r[1]},0),cost=riders*23000+6*15000+4*20000+70000+sale*4,net=total-cost,max=Math.max.apply(null,rev.map(function(r){return r[1]}).concat(1));
+$('#kpis').innerHTML=[[(kg/1000).toFixed(1)+' t','collected per month'],[riders+10,'jobs ('+riders+' riders, 10 hub and digital)'],[rs(total),'monthly revenue'],[rs(cost),'monthly operating cost'],[nf.format(sale),'green credit points (1 per saleable kg)'],[(net<0?'- ':'+ ')+rs(Math.abs(net)),'monthly operating balance']].map(function(k){return '<div><b>'+k[0]+'</b>'+k[1]+'</div>'}).join('');
+$('#bars').innerHTML=rev.map(function(r){return '<div class="bar"><span>'+r[0]+'</span><span><i style="width:'+(r[1]/max*100)+'%"></i></span><span>'+rs(r[1])+'</span></div>'}).join('');
+var per=v.ret+150*0.65*(v.price+1.5-4)-4*23000/(14*26);
+$('#verdict').textContent=net<0?'At these settings the cluster runs a monthly gap. B2B anchor clients close it fastest: break-even needs roughly '+nf.format(v.b2b+Math.ceil(-net/per))+' B2B and RWA clients with other settings unchanged.':'At these settings operating revenue covers operating cost. Capital costs are not included, and the pilot must prove these assumptions.';
+}
+$$('#inputs input').forEach(function(i){i.oninput=calc});calc();
+
+var top_=$('#top'),links=$$('nav ul a');
+top_.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
+function onScroll(){top_.classList.toggle('show',window.scrollY>500);var cur='';$$('main section').forEach(function(s){if(s.getBoundingClientRect().top<120)cur=s.id});links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur)})}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+$$('a[href="#refs"]').forEach(function(a){a.addEventListener('click',function(){$('#refs').open=true})});
+
+if('IntersectionObserver' in window){
+document.documentElement.classList.add('js');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+$$('.rv').forEach(function(el){io.observe(el)});
+}
+})();
+</script>
+</body>
+</html>
